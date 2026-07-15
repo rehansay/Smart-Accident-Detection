@@ -1,0 +1,7 @@
+names:
+- no_accident
+- accident
+nc: 2
+path: /Users/azamshaikh/Developer/Aiot-smart-accident-detection/backend/python/dataset
+train: images/train
+val: images/val
